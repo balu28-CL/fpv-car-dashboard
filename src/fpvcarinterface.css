@@ -1,0 +1,122 @@
+.controls {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.controls button {
+  width: 55px;
+  height: 55px;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.9);
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.stop {
+  background: red;
+  color: white;
+}
+.fpv-container {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* BACKGROUND */
+.bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+/* START SCREEN MUST BE ABOVE BACKGROUND */
+.start-screen {
+  position: absolute;
+  inset: 0;
+  z-index: 10;   /* 🔥 FIX */
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(0, 0, 0, 0.4);
+}
+.start-btn {
+  padding: 14px 30px;
+  font-size: 18px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  z-index: 11;
+}
+.dashboard {
+  position: absolute;
+  inset: 0;
+  z-index: 5;   /* 🔥 ensures visibility */
+}
+
+.hud {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  color: white;
+  background: rgba(0,0,0,0.5);
+  padding: 10px;
+  border-radius: 8px;
+  font-family: monospace;
+  z-index: 6;
+}
+
+.controls {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 6;
+}
+
+.controls button {
+  width: 55px;
+  height: 55px;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.stop {
+  background: red;
+  color: white;
+}
+.hud {
+  color: white;
+  font-family: monospace;
+}
